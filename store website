@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StrideX — Premium Footwear & Accessories</title>
+  <meta name="description" content="StrideX: Step into style. Premium shoes & accessories with a modern, dark + bright design aesthetic." />
+  <style>
+    :root{
+      --bg:#0a0f18;
+      --card:#111827;
+      --accent:#00e5ff;
+      --accent2:#ff3366;
+      --muted:#9ca3af;
+      --white:#ffffff;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',sans-serif;color:var(--white);background:linear-gradient(180deg,#05060b 0%,#0a0f18 100%);overflow-x:hidden}
+    header{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:rgba(255,255,255,0.03);backdrop-filter:blur(10px);position:sticky;top:0;z-index:10}
+    .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+    .logo img{width:40px;height:40px;border-radius:10px}
+    nav a{color:var(--muted);margin-left:20px;text-decoration:none;font-weight:500;transition:color .3s}
+    nav a:hover{color:var(--accent2)}
+    .hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:60px 40px;gap:40px}
+    .hero-text{max-width:600px}
+    .hero-text h1{font-size:50px;margin:0;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+    .hero-text p{color:var(--muted);font-size:18px;margin:20px 0 30px}
+    .btn{padding:12px 22px;border-radius:8px;font-weight:600;border:none;cursor:pointer;transition:0.3s}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#000;font-weight:700}
+    .btn-primary:hover{opacity:0.85}
+    .btn-outline{border:1px solid var(--accent);background:transparent;color:var(--accent)}
+    .btn-outline:hover{background:var(--accent);color:#000}
+    .hero img{max-width:480px;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,0.6);animation:float 4s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+    section{padding:60px 40px}
+    h2{text-align:center;font-size:36px;margin-bottom:40px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+    .card{background:var(--card);border-radius:12px;overflow:hidden;transition:transform .3s, box-shadow .3s}
+    .card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(0,0,0,0.6)}
+    .card img{width:100%;height:280px;object-fit:cover}
+    .card-body{padding:16px}
+    .card-body h4{margin:0 0 8px}
+    .card-body p{color:var(--muted);font-size:14px;margin:0 0 10px}
+    .price{font-weight:700;color:var(--accent2)}
+
+    .accessories{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+    .accessory{background:var(--card);border-radius:12px;padding:16px;text-align:center;transition:.3s}
+    .accessory:hover{transform:translateY(-5px)}
+    .accessory img{width:100px;height:100px;border-radius:50%;object-fit:cover;margin-bottom:10px}
+
+    form{max-width:600px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+    input,textarea{padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);background:transparent;color:var(--white)}
+    button{align-self:flex-end}
+
+    footer{padding:30px 40px;text-align:center;color:var(--muted);border-top:1px solid rgba(255,255,255,0.05)}
+
+    @media(max-width:700px){.hero-text h1{font-size:38px}.hero{padding:40px 20px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Simple_blue_shoe_logo.png" alt="StrideX logo" />
+      StrideX
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shoes">Shoes</a>
+      <a href="#accessories">Accessories</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Step Into Comfort & Style</h1>
+      <p>Discover the finest collection of shoes and accessories designed for those who move with confidence. Explore the latest trends and elevate every step with StrideX.</p>
+      <button class="btn btn-primary">Shop Now</button>
+      <button class="btn btn-outline">Explore</button>
+    </div>
+    <img src="https://images.unsplash.com/photo-1618354691439-5b7e5a2e4f60?auto=format&fit=crop&w=900&q=80" alt="hero shoes" />
+  </section>
+
+  <section id="shoes">
+    <h2>Featured Shoes</h2>
+    <div class="grid">
+      <div class="card"><img src="https://images.unsplash.com/photo-1606813907291-5cfba9b06bdb?auto=format&fit=crop&w=800&q=80" alt="AirFlex Runner"><div class="card-body"><h4>AirFlex Runner</h4><p>Lightweight running shoes with breathable mesh and neon accents.</p><div class="price">$129</div></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=800&q=80" alt="Urban StreetX"><div class="card-body"><h4>Urban StreetX</h4><p>Modern streetwear sneaker for everyday comfort and style.</p><div class="price">$99</div></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80" alt="Classic Leather"><div class="card-body"><h4>Classic Leather</h4><p>Elegant leather shoes for formal wear and special occasions.</p><div class="price">$149</div></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80" alt="TrailBlazer Pro"><div class="card-body"><h4>TrailBlazer Pro</h4><p>Durable outdoor shoes for adventures and rough terrains.</p><div class="price">$139</div></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1585386959984-a415522316a0?auto=format&fit=crop&w=800&q=80" alt="SkyBoost 2.0"><div class="card-body"><h4>SkyBoost 2.0</h4><p>Sporty sneaker with shock absorption and neon glow details.</p><div class="price">$119</div></div></div>
+      <div class="card"><img src="https://images.unsplash.com/photo-1617730096581-9e79b69c7b6e?auto=format&fit=crop&w=800&q=80" alt="Luxe Loafers"><div class="card-body"><h4>Luxe Loafers</h4><p>Premium slip-ons crafted with Italian suede leather.</p><div class="price">$159</div></div></div>
+    </div>
+  </section>
+
+  <section id="accessories">
+    <h2>Accessories</h2>
+    <div class="accessories">
+      <div class="accessory"><img src="https://images.unsplash.com/photo-1600185365483-26d7a6b8a44a?auto=format&fit=crop&w=600&q=80" alt="Leather Belt"><h4>Leather Belt</h4><p>Genuine leather belt for premium style.</p><div class="price">$49</div></div>
+      <div class="accessory"><img src="https://images.unsplash.com/photo-1572982836768-3d7b0c63f4c6?auto=format&fit=crop&w=600&q=80" alt="Shoe Cleaner Kit"><h4>Shoe Cleaner Kit</h4><p>Keep your shoes spotless and new.</p><div class="price">$19</div></div>
+      <div class="accessory"><img src="https://images.unsplash.com/photo-1515871204537-9b05b7329bd0?auto=format&fit=crop&w=600&q=80" alt="Stylish Socks"><h4>Stylish Socks</h4><p>Soft cotton socks in vibrant colors.</p><div class="price">$12</div></div>
+      <div class="accessory"><img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?auto=format&fit=crop&w=600&q=80" alt="Laces Pack"><h4>Laces Pack</h4><p>Bright-colored durable lace collection.</p><div class="price">$8</div></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="event.preventDefault();alert('Message sent successfully!')">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © <span id="year"></span> StrideX — Step Ahead in Style
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
